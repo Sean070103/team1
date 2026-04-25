@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brutalist-white: #FFFFFF;
+  --color-brutalist-black: #000000;
+  --color-brutalist-red: #FF3B3F;
+  --color-brutalist-red-dark: #E63336;
+  --color-brutalist-red-light: #FF6B6F;
+}
+
+@layer base {
+  body {
+    @apply bg-brutalist-white text-brutalist-black;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-black leading-tight;
+    letter-spacing: -0.02em;
+  }
+  
+  h1 {
+    @apply text-4xl sm:text-5xl md:text-7xl;
+  }
+  
+  h2 {
+    @apply text-3xl sm:text-4xl md:text-5xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+}
+
+@layer components {
+  .btn-brutalist {
+    @apply px-5 py-3 md:px-6 font-black text-base md:text-lg bg-brutalist-black text-brutalist-white border-3 border-brutalist-black hover:bg-brutalist-red hover:border-brutalist-red transition-all;
+  }
+  
+  .section-container {
+    @apply px-4 sm:px-6 py-14 md:px-12 md:py-24 max-w-7xl mx-auto;
+  }
+
+  .partners-carousel {
+    @apply overflow-hidden border-brutalist-black border-3 bg-brutalist-white;
+  }
+
+  .partners-track {
+    @apply flex gap-4 w-max p-3;
+    animation: partners-marquee 28s linear infinite;
+  }
+
+  .partners-item {
+    @apply shrink-0 w-[280px] md:w-[340px];
+  }
+}
+
+@keyframes partners-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
