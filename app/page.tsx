@@ -3,14 +3,61 @@ export default function Page() {
     <main className="min-h-screen bg-brutalist-white">
       {/* Top Navigation */}
       <header className="sticky top-0 z-50 bg-brutalist-white border-b-4 border-brutalist-black">
-        <nav className="section-container py-2.5 overflow-x-auto">
-          <div className="flex flex-nowrap gap-1.5 min-w-max">
-            <a href="#hero" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Home</a>
-            <a href="#programs" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Programs</a>
-            <a href="/events" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Events</a>
-            <a href="#media-kit" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Media Kit</a>
-            <a href="#members" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Members</a>
-            <a href="#partners" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Partners</a>
+        <nav className="section-container py-2">
+          <div className="md:hidden">
+            <input id="mobile-nav-home" type="checkbox" className="peer sr-only" />
+            <div className="flex justify-end">
+              <label
+                htmlFor="mobile-nav-home"
+                className="border-brutalist-black border-2 px-3 py-1.5 text-[10px] font-black tracking-[0.08em] uppercase"
+              >
+                Menu
+              </label>
+            </div>
+
+            <div className="fixed inset-0 z-[100] hidden peer-checked:block bg-black/70">
+              <div className="mx-auto h-full w-full max-w-[560px] bg-black text-white p-6 flex flex-col">
+                <div className="flex items-center justify-between mb-8">
+                  <p className="text-4xl font-black lowercase tracking-tight">team1 ph</p>
+                  <label htmlFor="mobile-nav-home" className="text-5xl leading-none cursor-pointer">×</label>
+                </div>
+                <div className="h-px bg-white/20 mb-6" />
+
+                <div className="space-y-4 text-3xl font-black uppercase tracking-[0.04em]">
+                  <a href="#hero" className="block">Home</a>
+                  <a href="#programs" className="block text-white/60">Programs</a>
+                  <a href="/events" className="block text-white/60">Events</a>
+                  <a href="#media-kit" className="block text-white/60">Media Kit</a>
+                  <a href="#members" className="block text-white/60">Members</a>
+                  <a href="#partners" className="block text-white/60">Partners</a>
+                </div>
+
+                <div className="mt-auto grid grid-cols-2 gap-3 pt-8">
+                  <button
+                    type="button"
+                    className="border border-white/30 px-4 py-3 text-xl font-semibold rounded-xl"
+                  >
+                    Login
+                  </button>
+                  <button
+                    type="button"
+                    className="bg-white text-black px-4 py-3 text-xl font-semibold rounded-xl"
+                  >
+                    Browse
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="hidden md:block overflow-x-auto overscroll-x-contain [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div className="flex w-max min-w-full flex-nowrap gap-1.5 pr-2">
+              <a href="#hero" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Home</a>
+              <a href="#programs" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Programs</a>
+              <a href="/events" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Events</a>
+              <a href="#media-kit" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Media Kit</a>
+              <a href="#members" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Members</a>
+              <a href="#partners" className="shrink-0 whitespace-nowrap border-brutalist-black border-2 px-3 py-1.5 text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Partners</a>
+            </div>
           </div>
         </nav>
       </header>
@@ -448,6 +495,77 @@ export default function Page() {
           </div>
         </div>
 
+        <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white p-5 sm:p-6 md:p-8">
+          <h3 className="text-brutalist-black text-3xl md:text-4xl font-black leading-none mb-6 uppercase">
+            Verify Member
+          </h3>
+
+          <form className="space-y-4">
+            <div className="space-y-2">
+              <label htmlFor="verify-email" className="block text-sm font-black tracking-[0.08em] uppercase">
+                Email Address
+              </label>
+              <input
+                id="verify-email"
+                type="email"
+                placeholder="name@example.com"
+                className="w-full border-brutalist-black border-3 px-4 py-3 text-base font-bold bg-brutalist-white focus:outline-none focus:ring-0"
+              />
+            </div>
+
+            <div className="space-y-2">
+              <label htmlFor="verify-x" className="block text-sm font-black tracking-[0.08em] uppercase">
+                X Handle
+              </label>
+              <div className="grid grid-cols-[auto_1fr]">
+                <span className="border-brutalist-black border-3 border-r-0 px-4 py-3 font-black">@</span>
+                <input
+                  id="verify-x"
+                  type="text"
+                  placeholder="username"
+                  className="w-full border-brutalist-black border-3 px-4 py-3 text-base font-bold bg-brutalist-white focus:outline-none focus:ring-0"
+                />
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <label htmlFor="verify-telegram" className="block text-sm font-black tracking-[0.08em] uppercase">
+                Telegram Handle
+              </label>
+              <div className="grid grid-cols-[auto_1fr]">
+                <span className="border-brutalist-black border-3 border-r-0 px-4 py-3 font-black">@</span>
+                <input
+                  id="verify-telegram"
+                  type="text"
+                  placeholder="username"
+                  className="w-full border-brutalist-black border-3 px-4 py-3 text-base font-bold bg-brutalist-white focus:outline-none focus:ring-0"
+                />
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <label htmlFor="verify-discord" className="block text-sm font-black tracking-[0.08em] uppercase">
+                Discord ID
+              </label>
+              <div className="grid grid-cols-[auto_1fr]">
+                <span className="border-brutalist-black border-3 border-r-0 px-4 py-3 font-black">@</span>
+                <input
+                  id="verify-discord"
+                  type="text"
+                  placeholder="username"
+                  className="w-full border-brutalist-black border-3 px-4 py-3 text-base font-bold bg-brutalist-white focus:outline-none focus:ring-0"
+                />
+              </div>
+            </div>
+
+            <button
+              type="button"
+              className="w-full sm:w-auto border-brutalist-black border-3 px-6 py-3 text-sm md:text-base font-black tracking-[0.08em] uppercase bg-brutalist-black text-brutalist-white hover:bg-brutalist-red transition-colors"
+            >
+              Check Status
+            </button>
+          </form>
+        </div>
       </section>
 
       {/* Footer */}
