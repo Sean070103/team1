@@ -1,61 +1,87 @@
 export default function Page() {
   return (
     <main className="min-h-screen bg-brutalist-white">
-      <aside className="hidden lg:flex fixed right-4 top-1/2 -translate-y-1/2 z-40">
-        <nav className="border-brutalist-black border-3 bg-brutalist-white/90 backdrop-blur-sm p-1.5 w-24 space-y-1.5 shadow-[5px_5px_0_0_#000]">
-          <a href="#hero" className="block border-brutalist-black border-2 px-1.5 py-1 text-[10px] tracking-wide font-black hover:bg-brutalist-red hover:text-brutalist-white hover:-translate-y-0.5 hover:shadow-[2px_2px_0_0_#000] active:translate-y-0 active:shadow-none transition-all duration-150">
-            HERO
-          </a>
-          <a href="#lead" className="block border-brutalist-black border-2 px-1.5 py-1 text-[10px] tracking-wide font-black hover:bg-brutalist-red hover:text-brutalist-white hover:-translate-y-0.5 hover:shadow-[2px_2px_0_0_#000] active:translate-y-0 active:shadow-none transition-all duration-150">
-            LEAD
-          </a>
-          <a href="#impact" className="block border-brutalist-black border-2 px-1.5 py-1 text-[10px] tracking-wide font-black hover:bg-brutalist-red hover:text-brutalist-white hover:-translate-y-0.5 hover:shadow-[2px_2px_0_0_#000] active:translate-y-0 active:shadow-none transition-all duration-150">
-            IMPACT
-          </a>
-          <a href="#join" className="block border-brutalist-black border-2 px-1.5 py-1 text-[10px] tracking-wide font-black hover:bg-brutalist-red hover:text-brutalist-white hover:-translate-y-0.5 hover:shadow-[2px_2px_0_0_#000] active:translate-y-0 active:shadow-none transition-all duration-150">
-            JOIN
-          </a>
+      {/* Top Navigation */}
+      <header className="sticky top-0 z-50 bg-brutalist-white border-b-4 border-brutalist-black">
+        <nav className="section-container py-2.5 overflow-x-auto">
+          <div className="flex flex-nowrap gap-1.5 min-w-max">
+            <a href="#hero" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Home</a>
+            <a href="#programs" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Programs</a>
+            <a href="/events" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Events</a>
+            <a href="#media-kit" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Media Kit</a>
+            <a href="#members" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Members</a>
+            <a href="#partners" className="border-brutalist-black border-2 px-2.5 py-1 text-[10px] sm:text-xs font-black tracking-[0.06em] uppercase hover:bg-brutalist-red hover:text-brutalist-white transition-colors">Partners</a>
+          </div>
         </nav>
-      </aside>
+      </header>
 
       {/* Hero Section */}
-      <section id="hero" className="section-container min-h-screen flex flex-col justify-center pt-8 md:pt-16">
+      <section id="hero" className="section-container min-h-screen flex flex-col justify-center pt-16 md:pt-20 scroll-mt-24">
         <div className="space-y-10">
-          <div className="border-brutalist-red border-4 md:border-6 bg-brutalist-white p-4 sm:p-6 md:p-10 shadow-[6px_6px_0_0_#000] md:shadow-[10px_10px_0_0_#000]">
-            <div className="border-brutalist-black border-3 mb-6 p-3 md:p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 bg-brutalist-white">
-              <p className="font-black text-[11px] md:text-sm tracking-[0.12em] sm:tracking-[0.18em] text-brutalist-black">
-                TEAM1 PHILIPPINES IDENTITY CARD
-              </p>
-              <p className="font-black text-[10px] md:text-xs tracking-[0.1em] md:tracking-[0.12em] text-brutalist-red">
+          <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white shadow-[6px_6px_0_0_#000] md:shadow-[10px_10px_0_0_#000]">
+            <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_auto] border-b-3 border-brutalist-black text-[10px] sm:text-[11px] font-black tracking-[0.12em]">
+              <p className="px-4 py-3 uppercase leading-tight">TEAM1 PHILIPPINES<br />IDENTITY CARD</p>
+              <div className="hidden md:flex items-center justify-center px-4 border-l-3 border-brutalist-black">
+                <span className="w-10 h-10 rounded-full border-3 border-brutalist-black flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" className="w-7 h-7" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                    <path d="M3 12h18M12 3c2.8 2.5 4.2 5.5 4.2 9S14.8 18.5 12 21M12 3c-2.8 2.5-4.2 5.5-4.2 9S9.2 18.5 12 21" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                  </svg>
+                </span>
+              </div>
+              <p className="px-4 py-3 uppercase bg-brutalist-red text-brutalist-white border-t-3 md:border-t-0 md:border-l-3 border-brutalist-black min-w-[290px]">
                 AVALANCHE COMMUNITY CHAPTER
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 md:gap-12 items-start">
-              <div>
-                <h1 className="text-brutalist-red mb-6 md:mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-[1.35fr_1fr_auto] border-b-3 border-brutalist-black">
+              <div className="p-4 md:p-5 border-b-3 md:border-b-0 md:border-r-3 border-brutalist-black">
+                <h1 className="text-brutalist-red mb-4 leading-[0.86]">
                   TEAM1<br />
-                  PHILIPPINES
+                  <span className="text-brutalist-black">PHILIPPINES</span>
                 </h1>
-                <p className="text-lg sm:text-xl md:text-2xl font-bold leading-tight max-w-3xl">
-                  Builders, creators, and gamers growing Avalanche in the Philippines.
+                <div className="h-[3px] bg-brutalist-black w-full mb-4" />
+                <p className="text-lg sm:text-xl md:text-[2rem] font-black leading-[1.05] uppercase">
+                  A global network of builders, developers, creatives, gamers and community members who grow <span className="text-brutalist-red">Avalanche Network.</span>
                 </p>
               </div>
 
-              <div className="border-brutalist-black border-4 p-3 sm:p-4 md:p-5 bg-brutalist-red justify-self-start md:justify-self-end">
-                <img src="/logo.png" alt="Team1 Philippines Logo" className="w-28 h-28 sm:w-32 sm:h-32 md:w-52 md:h-52" />
+              <div className="bg-brutalist-red border-b-3 md:border-b-0 md:border-r-3 border-brutalist-black p-5 md:p-8 flex items-center justify-center min-h-[300px]">
+                <img src="/logo.png" alt="Team1 Philippines Logo" className="w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 object-contain" />
+              </div>
+
+              <div className="hidden md:flex flex-col items-center justify-start py-5 px-3 gap-2">
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                <span className="w-1.5 h-1.5 bg-brutalist-black rounded-full" />
               </div>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="border-brutalist-black border-3 px-4 py-3 font-black text-sm md:text-base bg-brutalist-white">
-                BUILDER-LED
+            <div className="grid grid-cols-1 md:grid-cols-[auto_1fr_auto_auto]">
+              <div className="bg-brutalist-black text-brutalist-white px-5 py-3 border-b-3 md:border-b-0 md:border-r-3 border-brutalist-black flex items-center justify-center">
+                <svg viewBox="0 0 24 24" className="w-12 h-12" aria-hidden="true">
+                  <path d="M5 19L19 5M9 5h10v10" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="square" />
+                </svg>
               </div>
-              <div className="border-brutalist-black border-3 px-4 py-3 font-black text-sm md:text-base bg-brutalist-red text-brutalist-white">
-                COMMUNITY-FIRST
+              <div className="px-4 py-3 border-b-3 md:border-b-0 md:border-r-3 border-brutalist-black text-lg md:text-xl font-black tracking-[0.08em] uppercase flex items-center">
+                Official Community Identity
               </div>
-              <div className="border-brutalist-black border-3 px-4 py-3 font-black text-sm md:text-base bg-brutalist-white">
-                EXECUTION-DRIVEN
+              <div className="px-4 py-3 border-b-3 md:border-b-0 md:border-r-3 border-brutalist-black bg-[#FFD22D] text-lg md:text-xl font-black uppercase flex items-center justify-center">
+                Est. 2024
+              </div>
+              <div className="bg-brutalist-black text-brutalist-white flex items-stretch">
+                <span className="px-4 py-3 bg-brutalist-white text-brutalist-black text-2xl font-black border-r-3 border-brutalist-black flex items-center">
+                  001
+                </span>
+                <div className="px-4 py-3 flex items-center gap-3 min-w-0">
+                  <span className="text-sm md:text-base font-black tracking-[0.08em] uppercase whitespace-nowrap">Build • Connect • Grow</span>
+                  <span className="h-11 w-28 border-2 border-brutalist-white bg-[repeating-linear-gradient(90deg,#fff_0px,#fff_2px,#000_2px,#000_5px)]" />
+                </div>
               </div>
             </div>
           </div>
@@ -63,7 +89,7 @@ export default function Page() {
       </section>
 
       {/* Community Lead Section */}
-      <section id="lead" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24">
+      <section id="members" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24 scroll-mt-24">
         <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white p-5 sm:p-8 md:p-12">
           <div className="border-brutalist-black border-4 p-5 md:p-6 mb-8 bg-brutalist-white">
             <p className="text-xs md:text-sm font-black tracking-[0.15em] text-brutalist-red mb-3">
@@ -130,7 +156,7 @@ export default function Page() {
       </section>
 
       {/* Content Blocks */}
-      <section className="section-container space-y-8 md:space-y-12 border-t-6 border-brutalist-black pt-16 md:pt-24">
+      <section id="programs" className="section-container space-y-8 md:space-y-12 border-t-6 border-brutalist-black pt-16 md:pt-24 scroll-mt-24">
         {/* What We Do */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
           <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-black text-brutalist-white p-6 md:p-12 flex flex-col justify-between">
@@ -173,26 +199,42 @@ export default function Page() {
         </div>
       </section>
 
-      {/* Philosophy Section */}
-      <section className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24">
-        <div className="bg-brutalist-red text-brutalist-white border-brutalist-red border-4 md:border-6 p-6 md:p-12">
-          <h2 className="text-brutalist-white mb-6">OUR PHILOSOPHY</h2>
-          <div className="space-y-6 text-lg leading-relaxed">
-            <p className="font-bold">
-              We are uncompromising in our commitment to decentralization, innovation, and community empowerment.
+      {/* Events Section */}
+      <section id="events" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24 scroll-mt-24">
+        <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white p-6 md:p-12">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+            <h2 className="text-brutalist-black">ALL HOSTED EVENTS</h2>
+            <p className="text-sm md:text-base font-bold uppercase tracking-wide text-brutalist-black/80 max-w-xl">
+              Campus activations, workshops, partner meetups, and community showcases.
             </p>
-            <p>
-              Team1 Philippines is a grassroots Avalanche community built on transparency and direct participation.
-            </p>
-            <p>
-              We build for speed, scale, and real-world utility.
-            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/events" className="border-brutalist-black border-3 p-4 hover:-translate-y-0.5 hover:shadow-[4px_4px_0_0_#000] transition-all">
+              <p className="text-xs font-black tracking-[0.12em] text-brutalist-black/70 mb-2">EVENT 01</p>
+              <p className="text-base font-black">UNIVERSITY CONNECT</p>
+            </a>
+            <a href="/events" className="border-brutalist-black border-3 p-4 bg-brutalist-red text-brutalist-white hover:-translate-y-0.5 hover:shadow-[4px_4px_0_0_#000] transition-all">
+              <p className="text-xs font-black tracking-[0.12em] text-brutalist-white/80 mb-2">EVENT 02</p>
+              <p className="text-base font-black">AVALANCHE WORKSHOP SERIES</p>
+            </a>
+            <a href="/events" className="border-brutalist-black border-3 p-4 hover:-translate-y-0.5 hover:shadow-[4px_4px_0_0_#000] transition-all">
+              <p className="text-xs font-black tracking-[0.12em] text-brutalist-black/70 mb-2">EVENT 03</p>
+              <p className="text-base font-black">COMMUNITY BUILDER SESSIONS</p>
+            </a>
+          </div>
+          <div className="mt-4">
+            <a
+              href="/events"
+              className="inline-block border-brutalist-black border-3 px-4 py-2 text-xs md:text-sm font-black tracking-[0.08em] uppercase bg-brutalist-black text-brutalist-white hover:bg-brutalist-red transition-colors"
+            >
+              Open Events Portal
+            </a>
           </div>
         </div>
       </section>
 
       {/* Colleges & Partners Section */}
-      <section className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24">
+      <section id="partners" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24 scroll-mt-24">
         <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white p-6 md:p-12">
           <h2 className="text-brutalist-black mb-12">COLLEGES & PARTNERS</h2>
 
@@ -343,13 +385,13 @@ export default function Page() {
         </div>
       </section>
 
-      {/* Impact Section */}
-      <section id="impact" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24">
+      {/* Media Kit Section */}
+      <section id="media-kit" className="section-container space-y-8 border-t-6 border-brutalist-black pt-16 md:pt-24 scroll-mt-24">
         <div className="border-brutalist-black border-4 md:border-6 bg-brutalist-white p-6 md:p-12">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
-            <h2 className="text-brutalist-black">IMPACT METRICS</h2>
+            <h2 className="text-brutalist-black">MEDIA KIT</h2>
             <p className="text-sm md:text-base font-bold uppercase tracking-wide text-brutalist-black/80 max-w-xl">
-              We measure momentum by community strength, open participation, and execution speed.
+              Brand language and key identity pillars for Team1 Philippines.
             </p>
           </div>
 
@@ -405,50 +447,135 @@ export default function Page() {
             </button>
           </div>
         </div>
+
       </section>
 
       {/* Footer */}
-      <footer className="border-t-6 border-brutalist-black bg-brutalist-white">
-        <div className="section-container text-center space-y-4">
-          <p className="font-black text-lg">TEAM1 PHILIPPINES</p>
-          <p className="font-bold text-sm">
-            A community powered by Avalanche Network
-          </p>
-          <p className="text-xs text-brutalist-black/70">
-            This page is created by The Community of Avalanche Team1 in The Philippines
-          </p>
-          <div className="flex items-center justify-center gap-3 pt-1">
-            <a
-              href="https://web.facebook.com/avalancheteam1philippines"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Facebook"
-              className="border-brutalist-black border-2 px-3 py-1 text-xs font-black hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
-            >
-              FB
-            </a>
-            <a
-              href="http://instagram.com/avaxteam1/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram"
-              className="border-brutalist-black border-2 px-3 py-1 text-xs font-black hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
-            >
-              IG
-            </a>
-            <a
-              href="https://x.com/Avaxteam1"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="X"
-              className="border-brutalist-black border-2 px-3 py-1 text-xs font-black hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
-            >
-              X
-            </a>
+      <footer id="resources" className="border-t-6 border-brutalist-black bg-brutalist-white scroll-mt-24">
+        <div className="border-b-4 border-brutalist-black">
+          <div className="section-container py-8 md:py-10">
+            <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 md:gap-10 items-end">
+              <div>
+                <h2 className="text-brutalist-black text-[4rem] sm:text-[5rem] md:text-[6.2rem] leading-[0.88] font-black">
+                  TEAM1
+                  <br />
+                  PHILIPPINES
+                </h2>
+                <div className="h-[3px] bg-brutalist-black w-full max-w-[520px] mt-5" />
+              </div>
+
+              <div className="space-y-5">
+                <div className="flex items-center gap-3">
+                  <span className="w-12 h-12 bg-brutalist-red text-brutalist-white border-3 border-brutalist-red flex items-center justify-center text-xl font-black">
+                    A
+                  </span>
+                  <p className="text-lg font-black uppercase leading-tight">
+                    A community powered by
+                    <br />
+                    Avalanche Network
+                  </p>
+                </div>
+                <div className="grid grid-cols-2 gap-4">
+                  <a
+                    href="https://go.team1.network/philippines"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="border-brutalist-black border-3 bg-brutalist-white px-6 py-4 text-3xl font-black text-center uppercase shadow-[6px_6px_0_0_#000] hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
+                  >
+                    TEAM1
+                  </a>
+                  <a
+                    href="https://go.team1.network/philippines-cascade"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="border-brutalist-black border-3 bg-brutalist-white px-6 py-4 text-3xl font-black text-center uppercase shadow-[6px_6px_0_0_#000] hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
+                  >
+                    CASCADE
+                  </a>
+                  <a
+                    href="https://go.team1.network/philippines-builder"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="border-brutalist-black border-3 bg-brutalist-white px-6 py-4 text-3xl font-black text-center uppercase shadow-[6px_6px_0_0_#000] hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
+                  >
+                    BUILDER
+                  </a>
+                  <a
+                    href="https://go.team1.network/philippines-core"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="border-brutalist-black border-3 bg-brutalist-white px-6 py-4 text-3xl font-black text-center uppercase shadow-[6px_6px_0_0_#000] hover:bg-brutalist-red hover:text-brutalist-white transition-colors"
+                  >
+                    CORE
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
-          <p className="text-xs font-bold tracking-wider mt-8 pb-8">
-            © 2026 TEAM1 PHILIPPINES • AVALANCHE NETWORK
-          </p>
+        </div>
+
+        <div className="bg-brutalist-red border-b-4 border-brutalist-black">
+          <div className="section-container py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+            <div className="flex items-center gap-5">
+              <a
+                href="https://web.facebook.com/avalancheteam1philippines"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Facebook"
+                className="w-24 h-24 border-brutalist-black border-4 bg-brutalist-white shadow-[5px_5px_0_0_#000] flex flex-col items-center justify-center gap-0.5 hover:-translate-y-0.5 transition-transform"
+              >
+                <span className="w-11 h-11 rounded-full border-3 border-brutalist-black flex items-center justify-center text-3xl font-black leading-none">f</span>
+                <span className="text-xl font-black leading-none tracking-wide">FB</span>
+              </a>
+              <a
+                href="https://www.instagram.com/team1philippines"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Instagram"
+                className="w-24 h-24 border-brutalist-black border-4 bg-brutalist-white shadow-[5px_5px_0_0_#000] flex flex-col items-center justify-center gap-0.5 hover:-translate-y-0.5 transition-transform"
+              >
+                <span className="w-11 h-11 rounded-xl border-3 border-brutalist-black relative">
+                  <span className="absolute inset-0 flex items-center justify-center text-xl font-black">o</span>
+                  <span className="absolute right-1 top-1 w-1.5 h-1.5 bg-brutalist-black rounded-full" />
+                </span>
+                <span className="text-xl font-black leading-none tracking-wide">IG</span>
+              </a>
+              <a
+                href="https://t.me/team1philippines"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Telegram"
+                className="w-24 h-24 border-brutalist-black border-4 bg-brutalist-white shadow-[5px_5px_0_0_#000] flex flex-col items-center justify-center gap-0.5 hover:-translate-y-0.5 transition-transform"
+              >
+                <span className="w-11 h-11 flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" className="w-9 h-9" aria-hidden="true">
+                    <path fill="currentColor" d="M21.2 3.1L2.8 10.4c-1 .4-1 1.8.1 2.1l4.6 1.5 1.8 5.7c.3 1 1.7 1.2 2.3.4l2.6-3.2 4.5 3.3c.8.6 2 .1 2.2-.9l2.7-14.8c.2-1.2-1-2.2-2.2-1.4z" />
+                  </svg>
+                </span>
+                <span className="text-xl font-black leading-none tracking-wide">TG</span>
+              </a>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <img
+                src="/avalanche-logomark-white.svg"
+                alt="Avalanche logo"
+                className="h-10 md:h-12 w-auto"
+              />
+              <span className="text-brutalist-white text-4xl md:text-5xl font-black lowercase tracking-tight">
+                avalanche
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div className="py-0 px-0 flex flex-col sm:flex-row sm:items-stretch gap-0">
+            <p className="text-lg md:text-xl font-black tracking-[0.08em] uppercase sm:flex sm:items-center sm:shrink-0 py-5 pr-4">
+              © 2026 Team1 Philippines • Avalanche Network
+            </p>
+            <div className="h-20 sm:h-auto sm:min-h-[82px] w-full sm:w-[30%] sm:min-w-[280px] bg-[repeating-linear-gradient(-45deg,#000_0px,#000_9px,#fff_9px,#fff_16px)] border-l-4 border-brutalist-black ml-auto" />
+          </div>
         </div>
       </footer>
     </main>
